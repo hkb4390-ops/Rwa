@@ -1,0 +1,20 @@
+User-agent: HTTrack
+Disallow: /
+
+User-agent: Web2Zip
+Disallow: /
+
+User-agent: WebCopier
+Disallow: /
+
+User-agent: SiteSucker
+Disallow: /
+
+User-agent: Teleport
+Disallow: /
+
+User-agent: Offline Explorer
+Disallow: /
+
+User-agent: *
+Disallow: /api/
